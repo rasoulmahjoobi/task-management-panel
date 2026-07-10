@@ -1,0 +1,9 @@
+.add-contaner {
+    direction: rtl;
+   
+    
+}
+.add-div{
+    display: flex;
+    gap: 5px;
+}
