@@ -29,22 +29,10 @@ function App() {
       status: "doing",
     },
   ];
-  const [filter, setFilter] = useState("all");
 
-  let filteredData;
-
-  if (filter === "all") {
-    filteredData = testData;
-  } else if (filter === "done") {
-    filteredData = testData.filter((item) => item.status === "done");
-  } else {
-    filteredData = testData.filter((item) => item.status === "doing");
-  }
-  console.log("Filter:", filter);
-  console.log("Filtered Data:", filteredData);
   return (
     <div className="App">
-      <FilterData filter={filter} setFilter={setFilter} />
+      <FilterData testData={testData} />
     </div>
   );
 }
